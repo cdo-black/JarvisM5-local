@@ -1,0 +1,31 @@
+# ---- Binarios compilados -------------------------------------------------
+# Se regeneran con `make`. No se versionan: son específicos del equipo y la
+# versión de macOS donde se compilaron.
+jarvis-ears
+probe
+*.o
+*.dSYM/
+
+# ---- Registros y datos de ejecución --------------------------------------
+logs/
+*.log
+
+# ---- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- macOS ----------------------------------------------------------------
+.DS_Store
+._*
+
+# ---- Editores -------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+
+# ---- Configuración local --------------------------------------------------
+# Si algún día separas tu configuración personal de la de referencia, deja
+# config.py fuera y versiona config.example.py en su lugar.
+# config.py
